@@ -11,7 +11,7 @@ Please make sure a problem is not caused by this fork before reporting it upstre
 ## Server
 
 - Built for Paper 26.4 (Java 25).
-- The version is `3.3.5.6`, and `api-version` is `26.4`.
+- The version is `3.3.5.7`, and `api-version` is `26.4`.
 - Extensions must be built against this fork.
   Our [CHFeatures](https://github.com/kwangsoo-assemble/CHextension_CHFeatures) and [CHPaper](https://github.com/kwangsoo-assemble/CHextension_CHPaper_quadaFork) have builds for it.
 
